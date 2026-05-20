@@ -10,6 +10,7 @@ import codeforceroutes from './routes/codeforceroutes.js'
 import motivationalRoutes from './routes/motivationalRoutes.js';
 import UserProfileRoutes from './routes/userProfileRoutes.js';
 import otproutes from './routes/otproutes.js'
+import aiRoutes from './routes/ai.js';
 dotenv.config();
 
 const app = express();
@@ -26,6 +27,7 @@ app.use('/codeforce',codeforceroutes);
 app.use('/motivational',motivationalRoutes)
 app.use('/userprofile',UserProfileRoutes)
 app.use('/resetpassword',otproutes)
+app.use('/ai', aiRoutes)
 
 // Connect to MongoDB
 mongoose.connect(process.env.MONGODB_URI_CODEALLY)
